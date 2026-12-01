@@ -6,6 +6,7 @@ import qs.Services
 import qs.Widgets
 import qs.Modules.Plugins
 import qs.Modals.FileBrowser
+import qs.DCommon.Widgets
 
 PluginComponent {
     id: root
@@ -572,7 +573,7 @@ PluginComponent {
         Row {
             spacing: Theme.spacingXS
 
-            DankIcon {
+            DIcon {
                 name: root.applying ? "downloading" : "wallpaper"
                 size: Theme.iconSize - 4
                 color: root.applying ? Theme.primary : Theme.surfaceText
@@ -590,7 +591,7 @@ PluginComponent {
     }
 
     verticalBarPill: Component {
-        DankIcon {
+        DIcon {
             name: root.applying ? "downloading" : "wallpaper"
             size: Theme.iconSize - 4
             color: root.applying ? Theme.primary : Theme.surfaceText
@@ -741,7 +742,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "sort"
                                 size: 17
                                 color: Theme.surfaceVariantText
@@ -776,7 +777,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "photo_size_select_large"
                                 size: 17
                                 color: Theme.surfaceVariantText
@@ -817,7 +818,7 @@ PluginComponent {
                             anchors.centerIn: parent
                             spacing: Theme.spacingXS
 
-                            DankIcon {
+                            DIcon {
                                 name: "shuffle"
                                 size: 17
                                 color: randomArea.containsMouse && !root.applying ? Theme.onPrimary : Theme.surfaceText
@@ -857,7 +858,7 @@ PluginComponent {
                         anchors.rightMargin: Theme.spacingS
                         spacing: Theme.spacingS
 
-                        DankIcon {
+                        DIcon {
                             name: "folder"
                             size: 18
                             color: Theme.surfaceVariantText
@@ -1021,7 +1022,7 @@ PluginComponent {
                         spacing: Theme.spacingS
                         visible: root.loading && photoModel.count === 0
 
-                        DankIcon {
+                        DIcon {
                             name: "progress_activity"
                             size: 32
                             color: Theme.primary
@@ -1070,7 +1071,7 @@ PluginComponent {
                                 anchors.centerIn: parent
                                 spacing: Theme.spacingXS
 
-                                DankIcon {
+                                DIcon {
                                     name: "refresh"
                                     size: 17
                                     color: retryArea.containsMouse ? Theme.onPrimary : Theme.surfaceText

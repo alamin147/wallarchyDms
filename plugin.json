@@ -11,7 +11,7 @@
   "component": "./Wallarchy.qml",
   "icon": "wallpaper",
   "startupCheck": "./StartupCheck.qml",
-  "requires_dms": ">=1.0.0",
+  "requires_dms": ">=2.0.0",
   "compositors": ["any"],
   "distro": ["any"],
   "dependencies": ["curl"],
